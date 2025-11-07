@@ -1,0 +1,65 @@
+body{
+    background-color: rgb(203, 203, 176);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 100px;
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+.App{
+    background-color: beige;
+    border: 1px solid black;
+    width: 450px;
+    height: auto;
+    min-height: 550px;
+}
+
+.task{
+    margin-left: 30px;
+}
+
+.taskBar{
+    margin-right: 20px;
+    width: 250px;
+    font-style: italic;
+}
+
+#addButton{
+    background-color: rgb(223, 175, 175);
+    font-style: italic;
+}
+
+.App ul{
+    list-style-type: disc;
+    padding-left: 30px;
+}
+
+.taskItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 7px;
+    margin-right: 80px;
+  }
+
+  .taskItem::before {
+    content: "•";     
+    margin-right: 5px; 
+  }
+  
+  .taskText {
+    flex: 1;
+    word-break: break-word;
+    margin-right: 25px;
+  }
+  
+#taskButton{
+    background-color: rgb(246, 170, 170) ;
+}
+  
